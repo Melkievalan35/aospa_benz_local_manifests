@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <remote name="gitlab_crdroid"
+            fetch="https://gitlab.com/crdroidandroid/" />
+
+    <remote name="melkie"
+            fetch="https://github.com/Melkievalan35/" />
+
+    <!-- Device Tree -->
+    <project name="aospa_device_oneplus_benz"
+             path="device/oneplus/benz"
+             remote="melkie"
+             revision="calcite" />
+
+    <!-- Prebuilt Kernel -->
+    <project name="aospa_device_oneplus_benz-kernel"
+             path="device/oneplus/benz-kernel"
+             remote="melkie"
+             revision="calcite" />
+
+    <!-- Proprietary Vendor -->
+    <project name="aospa_vendor_oneplus_benz"
+             path="vendor/oneplus/benz"
+             remote="melkie"
+             revision="calcite" />
+
+    <!-- Oplus Hardware -->
+    <project name="aospa_hardware_oplus"
+             path="hardware/oplus"
+             remote="melkie"
+             revision="calcite" />
+
+    <!-- Kernel -->
+    <project name="crdroidandroid/android_kernel_oneplus_sm8550"
+             path="kernel/oneplus/sm8550"
+             remote="github"
+             revision="17.0" />
+
+    <!-- Kernel Device Trees -->
+    <project name="crdroidandroid/android_kernel_oneplus_sm8550-devicetrees"
+             path="kernel/oneplus/sm8550-devicetrees"
+             remote="github"
+             revision="17.0" />
+
+    <!-- Kernel Modules -->
+    <project name="crdroidandroid/android_kernel_oneplus_sm8550-modules"
+             path="kernel/oneplus/sm8550-modules"
+             remote="github"
+             revision="17.0" />
+
+    <!-- Pixelworks Interfaces -->
+    <project name="LineageOS/android_hardware_pixelworks_interfaces"
+             path="hardware/pixelworks/interfaces"
+             remote="github"
+             revision="lineage-24.0" />
+
+    <!-- Lunaris Dolby -->
+    <project name="crdroidandroid/android_packages_apps_LunarisDolby"
+             path="packages/apps/LunarisDolby"
+             remote="github"
+             revision="17.0" />
+
+    <!-- Dolby Vendor -->
+    <project name="proprietary_vendor_oneplus_dolby"
+             path="vendor/oneplus/dolby"
+             remote="gitlab_crdroid"
+             revision="17.0" />
+
+    <!-- IR Vendor -->
+    <project name="proprietary_vendor_oneplus_ir"
+             path="vendor/oneplus/ir"
+             remote="gitlab_crdroid"
+             revision="17.0" />
+
+</manifest>
